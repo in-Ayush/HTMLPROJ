@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Registration | EventSphere</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo-area">
+                <img src="images/logo.svg" alt="EventSphere Logo">
+                <div class="site-title">
+                    <h1>EventSphere</h1>
+                    <p>Event Discovery &amp; Registration Portal</p>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="event-details.html">Event Details</a></li>
+                    <li><a href="registration.html" class="active">Registration</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div>
+        <div class="section">
+            <div class="container">
+                <h2 class="section-title">Event Registration</h2>
+                <p class="section-subtitle">Complete the form below to reserve your spot at an upcoming event.</p>
+
+                <div class="form-container">
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <label for="fullname">Full Name *</label>
+                            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="organization">Organization / Team *</label>
+                            <input type="text" id="organization" name="organization" placeholder="e.g., Independent or Team Name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mobile">Mobile Number *</label>
+                            <input type="tel" id="mobile" name="mobile" placeholder="Enter 10-digit mobile number" pattern="[0-9]{10}" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="category">Interest Track *</label>
+                            <select id="category" name="category" required>
+                                <option value="">-- Select Your Track --</option>
+                                <option value="TECH">Technology &amp; Software</option>
+                                <option value="HARDWARE">Robotics &amp; Hardware</option>
+                                <option value="ARTS">Music, Dance &amp; Cultural Arts</option>
+                                <option value="SPORTS">Sports &amp; Athletics</option>
+                                <option value="GENERAL">General Attendee</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Pass Type *</label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="passtype" value="Standard Pass" required> Standard Pass</label>
+                                <label><input type="radio" name="passtype" value="VIP Pass"> VIP Pass</label>
+                                <label><input type="radio" name="passtype" value="Team Entry"> Team Entry</label>
+                                <label><input type="radio" name="passtype" value="Day Pass"> Day Pass</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="event">Select Event *</label>
+                            <select id="event" name="event" required>
+                                <option value="">-- Choose an Event --</option>
+                                <option value="Annual Tech Summit">Annual Tech Summit</option>
+                                <option value="Grand Cultural Fest">Grand Cultural Fest</option>
+                                <option value="City Sports Meet">City Sports Meet</option>
+                                <option value="Coding Championship">Coding Championship</option>
+                                <option value="Robotics Workshop">Robotics Workshop</option>
+                                <option value="Community Gala Night">Community Gala Night</option>
+                            </select>
+                        </div>
+
+                        <div class="form-buttons">
+                            <button type="submit" class="btn">Submit Registration</button>
+                            <button type="reset" class="btn btn-secondary" style="margin-left: 10px;">Reset Form</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <h4>EventSphere</h4>
+            <p>Event Management Portal &bull; &copy; 2027 All Rights Reserved</p>
+        </div>
+    </footer>
+
+</body>
+</html>
